@@ -6,16 +6,14 @@
 | :--- | :--- |
 | **Nama** | Freza M Akbar Azizi |
 | **NIM** | 362558302076 |
-| **Kelas** | `[Isi Kelas, misal: TRPL 3A]` |
-| **Mata Kuliah** | Interprobabilitas (Semester 3 — TRPL) |
+| **Kelas** | `[Isi Kelas, misal: TRPL 2E]` |
+| **Mata Kuliah** | Interprobabilitas |
 
 ---
 
 ## 1. Tujuan Praktikum
 
 1. Membangun REST API **Event** menggunakan **Laravel** (`v13.31.0`, PHP `8.4.24`) yang mencakup **Authentikasi** (Laravel Sanctum), **Otorisasi** (Token Abilities & kepemilikan data), **CRUD**, dan **Validation**.
-2. Mengimplementasikan **Unit Testing** dan **Integration/Feature Testing** menggunakan **Pest PHP** (`v5.1.4`) dan `pestphp/pest-plugin-laravel` (`v5.0.1`), mengikuti pola dari referensi [`mattripaldi/praktikum-api`](https://github.com/mattripaldi/praktikum-api).
-
 ---
 
 ## 2. Arsitektur & Cakupan Implementasi
