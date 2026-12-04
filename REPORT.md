@@ -6,8 +6,8 @@
 | :--- | :--- |
 | **Nama** | Freza M Akbar Azizi |
 | **NIM** | 362558302076 |
-| **Kelas** | `[Isi Kelas, misal: TRPL 2E]` |
-| **Mata Kuliah** | Interprobabilitas |
+| **Kelas** | TRPL 2E |
+| **Mata Kuliah** | Interoperabilitas |
 
 ---
 
